@@ -1,0 +1,1 @@
+{"dependencies":{},"description":"Sum up 6 December's world news in one image","license":"MIT","main":"main.ts","name":"news-image-20261206","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
